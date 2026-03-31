@@ -1,0 +1,12 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "rootDir": "src",
+    "outDir": "dist-cli",
+    "noEmit": false,
+    "types": ["node"]
+  },
+  "include": ["src/index.ts", "src/board.ts", "src/solver.ts", "src/types.ts", "src/puzzles.ts"]
+}
